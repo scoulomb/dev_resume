@@ -1,0 +1,137 @@
+# Switch Jobs
+
+## Recommandation de Pierre-Luc NOEL
+
+Apres mon annonce de recherche  
+Pierre-Luc trouve que d’envisager un départ de LIC pour acquérir de l’expérience dans un domaine que je ne maîtrise pas encore a du sens, afin de démontrer ma capacité à obtenir des résultats par les autres (achieve through other)
+
+➡️ **My comment:** ceci est partiellement faux car le domaine de la migration est different de l’automation de la configuration SI
+
+Il a souligné que l’équipe allait probablement se réduire dans un avenir proche. Dans ce contexte, il estime qu’un départ pourrait être bénéfique, car les perspectives d’évolution en tant que manager seraient limitées. Plus un rôle contributeur individuel.
+
+J’ai également mentionné que je n’ai pas eu l’opportunité de valoriser mes compétences managériales, en raison de la double casquette actuelle. Même si Olivia demande à ce que le manager joue à la fois le rôle de PO et de manager, cela reste difficile à concilier.  
+Problématique car quand demande de level on regarde mgr
+
+Même pour cette année 2025, cette année j’ai fait la même chose donc le GG12 peut être dû à avoir
+
+Pierre-Luc rencontre d’ailleurs une problématique similaire : il a tenté de positionner un tech lead en tant que manager, mais du coup pas un manager. À l’inverse, un profil purement orienté "people management" ne correspond pas non plus aux attentes
+
+Enfin, il a évoqué la possibilité de restructurer l’organisation après le départ d’Edward EMMENDORFER (qu’il n’envisage pas avant deux ans), afin de me donner davantage de visibilité, notamment en donnant de plus de scope avec des équipes basées à BLR.
+
+➡️ **My comment:** J’ai déjà des équipes à BLR en tant que manager fonctionnel. On aurait pu aussi me donner le scope de people management de ces personnes (pas beaucoup plus de travail)
+
+---
+
+## English Translation
+
+Pierre-Luc thinks that considering a departure from LIC to gain experience in a field I don’t yet master makes sense, as a way to demonstrate my ability to achieve results through others.  
+➡️ **My comment:** This is only partially true because the field of migration is different from SI configuration automation.
+
+He pointed out that the team will likely shrink in the near future. In this context, he believes a departure could be beneficial, as the prospects for growth as a manager would be limited — more of an individual contributor role.
+
+I also mentioned that I haven’t had the opportunity to showcase my managerial skills due to my current dual role. Even though Olivia expects the manager to act as both PO and manager, it remains difficult to reconcile both. This is problematic because when it comes to leveling, they look at the manager role.
+
+Even for this year, 2025, I’ve done the same thing — so the GG12 might NOT be justified.
+
+Pierre-Luc is facing a similar issue: he tried to position a tech lead as a manager, but that person isn’t truly a manager. Conversely, a profile focused purely on people management doesn’t meet expectations either.
+
+Finally, he mentioned the possibility of restructuring the organization after Edward EMMENDORFER’s departure (which he doesn’t foresee for another two years), to give me more visibility — notably by expanding my scope with teams based in BLR.  
+➡️ **My comment:** I already manage teams in BLR functionally. I could have also been given the people management scope for those individuals (not much more work).
+
+---
+
+## Message to Ed
+
+Ed, I’d like to talk about my next steps.
+
+With the project nearing a milestone and the team shifting toward:
+- maintenance support for links migration as LIM is leading execution
+- Team reduction in the future
+
+I see limited growth potential in the department under the current setup.
+
+So I am looking for options:
+- Stay in LIC area but with a setup where I can grow: open to option (merge AUD, nw planner….)
+- Internal move outside LIC to gain experience in a new field and demonstrate leadership through others, on a new topic  
+    - Also, I’ve been in a dual PO/manager role, which makes it hard to fully demonstrate my managerial capabilities—especially since level discussions focus on the manager side. All effort on PO is not recognized even if Olivia asks for it  
+    - Be PO of a team with more than 12 members is hard work  
+    - Even this year, I’ve continued in that hybrid role, so I’m not sure GG12 is justified.
+- External move
+
+I’d really appreciate your thoughts on how I can best position myself for growth—whether that’s through a new opportunity
+
+---
+
+## Sébastien
+
+Équipe ERD Nice  
+Voir Dioli  
+Réparti dans des SAFe  
+Passer interview
+
+---
+
+## Internal Application Message
+
+Salut Sébastien,  
+Merci pour notre discussion d’hier.  
+J’ai fait part à Edward et Pierre-Luc en 1-1 de ma volonté de bouger en interne, et après réflexion, je pense que la team ACS SRE pourrait me correspondre.  
+Je compte donc postuler officiellement sur Workday (je ferai ça ce week-end)  
+Dis-moi si tu es dispo pour un entretien la semaine prochaine comme convenu si mon profil t’intéresse,  
+Je serai sur site mardi et jeudi semaine pro
+
+---
+
+## Role Summary
+
+**People Manager and SAFe Product Owner, Connectivity migration to the cloud**
+
+### Long Version
+
+As part of Amadeus’ strategic initiative to decommission its on-premise data center in Erding, I led the migration of customer and partner connectivity to the cloud.
+
+A “link” refers to the network connectivity between an Amadeus application and a customer (e.g., airline, airport, hotel system) or partner (e.g., payment provider, aggregator). Each link involves routing, DNS, firewall permissions, SNAT policies, F5 load balancers, and TLS certificates.
+
+To scale the migration of over 15,000 connectivity endpoints from on-premise data-center to the cloud edge (Equinix POP), I formed and led a cross-site engineering team of 12+ members across Nice, Munich, and Bangalore, serving as both Product Owner and People Manager.
+
+This cloud edge architecture enables Amadeus to expose its own IPs to customers while seamlessly routing traffic to Azure, or on-premise applications during the transition phase, and in future to other cloud providers.
+
+**Team Key responsibilities and achievements:**
+- Conducted a comprehensive inventory of existing connectivity.
+- Mitigated proximity loss between network devices and cloud workloads (e.g., TLS re-encryption).
+- Automated the redeployment of F5 configurations, TLS certificates, firewall permissions, and SNAT policies in the cloud.
+- Implemented traffic switch automation via router updates.
+- Introduced a blueprint-driven model for scalable configuration updates.
+
+Additionally, we developed a NetOps framework to automate the full lifecycle of link creation between customers and Amadeus applications in Azure, ensuring long-term scalability and operational efficiency.
+
+---
+
+### Notes
+
+See real work in prez-new-gen, split I/O 
+Here also we show the 2 wfl in inbound
+
+https://amadeusworkplace.sharepoint.com/:p:/r/sites/Linksautoincloud/_layouts/15/Doc.aspx?sourcedoc=%7BED6984F5-BE1F-44A1-A811-B7BF7462A58A%7D&file=20250711_system_demo_links%20-%20Copy.pptx&action=edit&mobileredirect=true
+(Added in original D notes)
+
+### Short Enhanced Version
+
+**Engineering Manager & Product Owner – Cloud Connectivity Automation**  
+Amadeus – Villeneuve Loubet | Since End of 2022
+
+- Took on managerial responsibility for a small team, successfully delivering the final phase of SI configuration automation.
+- At the end of 2022, in alignment with Amadeus’ strategic initiative to decommission its on-premise data center in Erding, pivoted the team’s focus toward cloud migration. Scaled and led the development of an automation framework to transparently migrate over 15,000 customer and partner connectivity endpoints to the cloud edge (Equinix POP), ensuring continuity and minimal disruption.
+- Built and managed a cross-site engineering team (~12 members) across Nice, Munich, and Bangalore, serving in a dual capacity as Product Owner and People Manager—aligning delivery with business priorities and fostering team growth.
+- Each connectivity “link” between Amadeus applications and external systems involved complex network components—routing, DNS, firewalls, SNAT, F5 load balancers, and TLS certificates. The automation framework streamlined the redeployment of these elements in the cloud in a transparent way (no IP change on customer side), addressed proximity-related challenges such as TLS re-encryption, and introduced a blueprint-driven model for scalable configuration.
+- Initiated a self-service platform to automate the lifecycle of cloud-based connectivity links, driving long-term scalability, operational efficiency, and reduced manual intervention.
+- Oversaw the Astek DBS external service, managing external SI configuration (Webservice) and ensuring alignment with internal standards and delivery expectations.
+
+---
+
+## References
+
+- [System Demo Presentation](20250711_system_demo_links%20-%20Copy.pptx) -> aug 21 start mamager role
+https://outlook.office365.com/mail/deeplink/read/AAMkADEzMTg4MGQ5LWRkNzktNDMxMC05MTQwLWRlYTEwYWIxYzE2NwBGAAAAAADyjKv-SclkTrcO9bZ-m-rQBwAJuxWwRMjXS6-zFZIHwANsAAAAAAEZAAAJuxWwRMjXS6-zFZIHwANsAAAABAyJAAA%3d?ItemID=AAMkADEzMTg4MGQ5LWRkNzktNDMxMC05MTQwLWRlYTEwYWIxYzE2NwBGAAAAAADyjKv%2FSclkTrcO9bZ%2Fm%2FrQBwAJuxWwRMjXS6%2FzFZIHwANsAAAAAAEZAAAJuxWwRMjXS6%2FzFZIHwANsAAAABAyJAAA%3D&exvsurl=1
+- [LIC Status Presentation](LIC_Status_24MAY23_DRAFT_v3.pptx) -> sept 22 start liC
+https://amadeusworkplace-my.sharepoint.com/:p:/r/personal/mlisiewicz_amadeus_com/_layouts/15/Doc.aspx?sourcedoc=%7B73297A8D-078D-4855-9626-A03638B3A8D6%7D&file=LIC_Status_24MAY23_DRAFT_v3.pptx&action=edit&mobileredirect=true&DefaultItemOpen=1
