@@ -20,10 +20,11 @@ See [changelog](./changelog.md)
 
 ### Updating project
 
-- For updating CV, update directly latex portion
+- For updating CV, update directly latex portion, re-generate pdf with tag
 - For updating static site 
   - Option 1: new gen from copilot
   - Option 2: sync with latex cv
+- Update release notes
 - Ideally do a `git commit -m "deliver v1.0.0"`, `git tag 1.0.0`, `git push`
 
 ## Linkedin and workday sync
@@ -42,4 +43,6 @@ Additional potential Improvements of [cv-1.0.0](./overleaf-output/cv-1.0.0.pdf)
 - Hotel
   - say used by IHG
   - Say GDS is doing the link between hotelier and CRS - Do not do
+
 - Add certification SAFe PO/PM: https://www.credly.com/badges/3305c8a4-9eb8-4be8-920e-25c4e1450d0b/linked_in_profile
+- Remove phone number from website
