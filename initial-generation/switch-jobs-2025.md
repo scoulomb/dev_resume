@@ -127,6 +127,8 @@ Amadeus – Villeneuve Loubet | Since End of 2022
 - Initiated a self-service platform to automate the lifecycle of cloud-based connectivity links, driving long-term scalability, operational efficiency, and reduced manual intervention.
 - Oversaw the Astek DBS external service, managing external SI configuration (Webservice) and ensuring alignment with internal standards and delivery expectations.
 
+==> then [final-version.tex](../final-version.tex) @2faea6faf817b8c42d178049c093d2e79b678381
+
 ---
 
 ## References
