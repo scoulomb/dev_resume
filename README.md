@@ -25,7 +25,7 @@ See [changelog](./changelog.md)
   - Option 1: new gen from copilot
   - Option 2: sync with latex cv
 - Update release notes
-- Ideally do a `git commit -m "deliver v1.0.0"`, `git tag 1.0.0`, `git push`
+- Ideally do a `git commit -m "deliver v1.0.0"`, `git tag 1.0.0`, `git push origin tag 1.0.0`
 
 ## Linkedin and workday sync
 
