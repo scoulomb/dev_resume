@@ -45,4 +45,6 @@ Additional potential Improvements of [cv-1.0.0](./overleaf-output/cv-1.0.0.pdf)
   - Say GDS is doing the link between hotelier and CRS - Do not do
 
 - Add certification SAFe PO/PM: https://www.credly.com/badges/3305c8a4-9eb8-4be8-920e-25c4e1450d0b/linked_in_profile
-- Remove phone number from website
+- Add cka id number: https://www.credly.com/badges/2343b327-4246-4761-a28e-0c306a7c6601/public_url, CKAD-2000-004607-0100
+- Not LFC131
+- Remove phone number from website, fix `\textasciitilde`
