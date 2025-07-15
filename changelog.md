@@ -1,6 +1,26 @@
 # Change log
 
-Version matches git tag
+Version matches git 
+
+## [1.x.x] - 2025-07-15
+
+### Added
+
+#### Latex CV changes
+- Hotel
+  - say used by IHG
+  - Say GDS is doing the link between hotelier and CRS - Do not do
+- Add certification SAFe PO/PM: https://www.credly.com/badges/3305c8a4-9eb8-4be8-920e-25c4e1450d0b/linked_in_profile
+- Add cka id number: https://www.credly.com/badges/2343b327-4246-4761-a28e-0c306a7c6601/public_url, CKAD-2000-004607-0100
+- Add LFC131
+- Removed usage of `\textasciitilde` as causing issue in Copilot HTML generation
+
+#### Static site change  
+
+- Regenerate full website via Copilot
+- Document to remove phone number in CV generation 
+- Added landing 
+- Make a deployment script
 
 ## [1.0.0] - 2025-07-13
 

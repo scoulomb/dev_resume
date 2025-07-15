@@ -21,30 +21,21 @@ See [changelog](./changelog.md)
 ### Updating project
 
 - For updating CV, update directly latex portion, re-generate pdf with tag
-- For updating static site 
+- For updating static site (Web CV and Landing Page) <!-- Landing added after and OK as here we re-use prompt unlike [initial latex](./initial-generation) --> 
   - Option 1: new gen from copilot
   - Option 2: sync with latex cv
-- Update release notes
-- Ideally do a `git commit -m "deliver v1.0.0"`, `git tag 1.0.0`, `git push origin tag 1.0.0`
+- Update [release notes](./changelog.md)
+- Redeploy website via [script](./static-website/deploy.sh)
+- Ideally do a `git commit -m "[optional xxxx and] deliver v1.0.0"`, `git tag 1.0.0`, `git push origin tag 1.0.0`
 
 ## Linkedin and workday sync
 
-Sync with version `1.0.0`
+IN: Sync on `1.0.0` version
+WD: Sync on `1.0.0` version
 
 ## Improvement TODO
-
-Additional potential Improvements of [cv-1.0.0](./overleaf-output/cv-1.0.0.pdf)
 
 - [OK] Keep as is but: From old linkedin had started mgr role in may 21, contradict [initial generation](./initial-generation/initial_resume_from_copilot.tex)
 
 - [OK] I had a doubt here with new version vs original but keep current version over
 > Design and development of an interactive multimedia system that enables a continuous form of interaction between different sizes of screen with varying modalities of interaction. Technology used: Android, Python and Kinect.
-
-- Hotel
-  - say used by IHG
-  - Say GDS is doing the link between hotelier and CRS - Do not do
-
-- Add certification SAFe PO/PM: https://www.credly.com/badges/3305c8a4-9eb8-4be8-920e-25c4e1450d0b/linked_in_profile
-- Add cka id number: https://www.credly.com/badges/2343b327-4246-4761-a28e-0c306a7c6601/public_url, CKAD-2000-004607-0100
-- Not LFC131
-- Remove phone number from website, fix `\textasciitilde`
