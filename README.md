@@ -25,13 +25,21 @@ See [changelog](./changelog.md)
   - Option 1: new gen from copilot
   - Option 2: sync with latex cv
 - Update [release notes](./changelog.md)
-- Redeploy website via [script](./static-website/deploy.sh)
+- Regenerate [PDT out](./overleaf-output) if required. See [semantic versioning](#semantic-version)
+- Redeploy website via [script](./static-website/deploy.sh) if required. See [semantic versioning](#semantic-version)
 - Ideally do a `git commit -m "[optional xxxx and] deliver v1.0.0"`, `git push`,  `git tag 1.0.0`, `git push origin tag 1.0.0`
 
 ## Linkedin and workday sync
 
 IN: Sync on `1.1.1` version
 WD: Sync on `1.0.0` version
+
+
+## Semantic version
+
+- First digit: major
+- Second digit: minor
+- Third digit: PDF and web output unchanged
 
 ## Improvement TODO
 

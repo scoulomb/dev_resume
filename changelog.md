@@ -2,6 +2,14 @@
 
 Version matches git 
 
+
+## [1.1.2] - 2025-07-15
+
+### Fixed
+
+- Doc
+
+
 ## [1.1.1] - 2025-07-15
 
 ### Fixed
