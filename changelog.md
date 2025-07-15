@@ -2,6 +2,12 @@
 
 Version matches git 
 
+## [1.1.1] - 2025-07-15
+
+### Fixed
+
+- Deployment script
+
 ## [1.x.x] - 2025-07-15
 
 ### Added

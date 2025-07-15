@@ -26,7 +26,7 @@ See [changelog](./changelog.md)
   - Option 2: sync with latex cv
 - Update [release notes](./changelog.md)
 - Redeploy website via [script](./static-website/deploy.sh)
-- Ideally do a `git commit -m "[optional xxxx and] deliver v1.0.0"`, `git tag 1.0.0`, `git push origin tag 1.0.0`
+- Ideally do a `git commit -m "[optional xxxx and] deliver v1.0.0"`, `git push`,  `git tag 1.0.0`, `git push origin tag 1.0.0`
 
 ## Linkedin and workday sync
 
