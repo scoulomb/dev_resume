@@ -30,7 +30,7 @@ See [changelog](./changelog.md)
 
 ## Linkedin and workday sync
 
-IN: Sync on `1.0.0` version
+IN: Sync on `1.1.1` version
 WD: Sync on `1.0.0` version
 
 ## Improvement TODO
