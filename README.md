@@ -42,8 +42,12 @@ WD: Sync on `1.0.0` version
 - Third digit: PDF and web output unchanged
 
 ## Improvement TODO
+<!-- move to [changelog](./changelog.md) when done -->
 
 - [OK] Keep as is but: From old linkedin had started mgr role in may 21, contradict [initial generation](./initial-generation/initial_resume_from_copilot.tex)
 
 - [OK] I had a doubt here with new version vs original but keep current version over
 > Design and development of an interactive multimedia system that enables a continuous form of interaction between different sizes of screen with varying modalities of interaction. Technology used: Android, Python and Kinect.
+
+- 17 jul: Could say hotel is Intercontental + new contract in CRS experience - VERY optional abd actually not sure better as mentioned network in other xp
+- 17 jul: Describe more network device in LIC experience - VERY Optional as too long -- See [switch-jobs-2025.md#long-version](./initial-generation/switch-jobs-2025.md#long-version) - Optional
