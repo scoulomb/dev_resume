@@ -137,3 +137,68 @@ Amadeus – Villeneuve Loubet | Since End of 2022
 https://outlook.office365.com/mail/deeplink/read/AAMkADEzMTg4MGQ5LWRkNzktNDMxMC05MTQwLWRlYTEwYWIxYzE2NwBGAAAAAADyjKv-SclkTrcO9bZ-m-rQBwAJuxWwRMjXS6-zFZIHwANsAAAAAAEZAAAJuxWwRMjXS6-zFZIHwANsAAAABAyJAAA%3d?ItemID=AAMkADEzMTg4MGQ5LWRkNzktNDMxMC05MTQwLWRlYTEwYWIxYzE2NwBGAAAAAADyjKv%2FSclkTrcO9bZ%2Fm%2FrQBwAJuxWwRMjXS6%2FzFZIHwANsAAAAAAEZAAAJuxWwRMjXS6%2FzFZIHwANsAAAABAyJAAA%3D&exvsurl=1
 - [LIC Status Presentation](LIC_Status_24MAY23_DRAFT_v3.pptx) -> sept 22 start liC
 https://amadeusworkplace-my.sharepoint.com/:p:/r/personal/mlisiewicz_amadeus_com/_layouts/15/Doc.aspx?sourcedoc=%7B73297A8D-078D-4855-9626-A03638B3A8D6%7D&file=LIC_Status_24MAY23_DRAFT_v3.pptx&action=edit&mobileredirect=true&DefaultItemOpen=1
+
+## Technical interview Seb T.
+
+
+### 🕒 Timing
+- **Duration**: 10:00 – 12:10
+
+### 🧠 Topics Covered
+
+#### 👥 Team Management & Leadership
+- Handling **conflict situations**
+- Approaches to **salary increase discussions**
+- Delegation strategies for managing a **20-person team** during performance reviews (PDRs)
+- Planning for a team’s:
+  - **First week**
+  - **First 6 months**
+  - **First year**
+- Encouraging and fostering **innovation** (mention of “Conner” possibly refers to a framework or person)
+
+#### ⚙️ Technical Question
+- Scaling a **Kubernetes cluster** from 200 to 400 nodes:
+  - What to pay attention to during this scale-up
+
+### 🧩 Process & Next Steps
+- Next step: **Interview with Delphine Arnaud**, possibly in a **shadowing** format
+- Feedback was **very positive**, but the interviewer also saw another candidate **yesterday**
+- Notable remark: **GG (grade group)** is not about volume but about the **seniority and impact** you bring
+
+### 📌 Additional Notes
+- Mention of **Telle Emmendorfer** applying (possibly for a related role)
+- Suggestion to **review the competency matrix**
+- Upcoming:
+  - Meet **Seb**, the team’s boss
+  - **HR interview scheduled for Tuesday**
+
+
+## Discussion Selva 
+
+
+### 👤 Meeting Context
+- **Person Met**: Selva
+- **Format**: Informal meeting (not a formal interview)
+- **Reputation**: Selva knows me by reputation
+
+### 🧠 Key Discussion Points
+
+#### 🔧 Technical Expectations
+- Selva emphasized that **technical knowledge is mandatory** to be part of this team. He will not judge me on this. but he thinks it is necessary to get team output
+- He is looking for a **"Cyril-like" profile**, suggesting a preference for a candidate with similar skills or experience.
+
+#### ⚠️ Concerns Raised
+- Selva expressed concern that **Oliva and Luc may not release the candidate** due to their current work in **LIC**.
+- The mention of LIC **raised a red flag** for Selva.
+
+
+## P&C interview
+
+Hello Sylvain, alors le principe, c'est que j'assesse le potentiel du candidat vs les expectations Amadeus a travers differents types de questions, plus ou moins ouvertes, plus ou moins precises, mais toujours sur la base d'exemples concrets que tu pourrais m'apporter 
+ 
+Etant donne que tu es deja manager, et que tu as fait la manager induction il y a peu de temps, il ne devrait pas y avoir de surprise pour toi  
+ 
+Je ne t'en dis pas plus pour garder une part de spontaneite et de naturel, mais retiens qu'il n'y a aucun piege, l'objectif c'est d'avoir une conversation et que tu me partages ce qui te semble etre important 
+
+Tips: manager induction slide and propmt
+> prepare STAR interview example question and answers
