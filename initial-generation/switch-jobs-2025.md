@@ -194,6 +194,9 @@ https://amadeusworkplace-my.sharepoint.com/:p:/r/personal/mlisiewicz_amadeus_com
 
 ## P&C interview
 
+### Interview prep
+
+
 Hello Sylvain, alors le principe, c'est que j'assesse le potentiel du candidat vs les expectations Amadeus a travers differents types de questions, plus ou moins ouvertes, plus ou moins precises, mais toujours sur la base d'exemples concrets que tu pourrais m'apporter 
  
 Etant donne que tu es deja manager, et que tu as fait la manager induction il y a peu de temps, il ne devrait pas y avoir de surprise pour toi  
@@ -202,3 +205,80 @@ Je ne t'en dis pas plus pour garder une part de spontaneite et de naturel, mais 
 
 Tips: manager induction slide and propmt
 > prepare STAR interview example question and answers
+
+
+### P&C interview feedback
+
+**Feedback sur Sylvain**
+
+**Sylvain a toutes les skills, très bien.**  
+Confiant, il peut évoluer vers du senior management.  
+Smart, très bons réflexes managériaux.  
+Carte en main pour devenir SM.
+
+Doit préparer l’évolution vers GG12.
+
+---
+
+**Points de développement**
+
+- **Listening skills** : laisser l’autre parler, marquer des pauses pour l’aider à embrayer sur un autre sujet. 
+- Feedback pas forcément valable car interview — peut aussi être une stratégie sans certaines conditions.
+
+- **Maladresse / manque de maturité** : gagner en diplomatie et lisser le discours.  
+  - « Dégager les contractors quand tu veux »  
+  - « Profil junior que j’ai fait grandir — redevable »  
+  - « Profil plus senior — moins sous emprise »
+
+
+Je vais rester GG11 un peu de travers mais OK, pas pousser
+
+## Intro email 
+
+### Example Cyril T
+
+````text
+Hi All,
+Following today's team meeting, I would like to announce that Cyril T. will join ACS as the new Unit Manager for the ACS PaaS Emea team. 
+He will start beginning of MAY and I will do a handover with him to ensure continuity on all the current discussions. Cyril has joined Amadeus in 2016 as a production support Engineer. In 2018, he became the manager of his team and has transitioned the group to devops Agile. He was involved in several projects to migrate SECO and other applicative modules to OpenShift.  Please join me in wishing Cyril every success in his new role.
+
+
+la partie en gras et la partie qu'il avait construit de son coter
+````
+
+Mine
+
+```text
+Sylvain began his journey at Amadeus in 2014 as a software engineering intern in the Hospitality division.
+Over the years, he has held various engineering roles across Hospitality, API and Web Services (1A4DEV), and Infrastructure. 
+Most recently, he led a cross-site engineering team focused on link automation and migration to Equinix POP.
+Outside of work, Sylvain enjoys swimming and spends his free time building home automation projects.
+
+Please join me in welcoming Sylvain to his new role and wishing him every success with the ACS team.
+```
+
+And pic 
+
+![](./../appendix/pictures-unused/bisoli-crop.jpeg)
+
+<!— we automate migration and new links creation in Equinix POP, Equinix POP is the cloud edge, cf PrezNewGen   —>
+
+## Team feedback
+
+Mouna said very happy to have me as manager 
+Deserves good team
+Good for me but bad news for the team 
+
+Larisa hope to work again
+
+```text
+Hi Sylvain, I could see that it was hard for you to share that with the team and I can imagine this is a bittersweet moment for you. 
+It's great that you're moving on to a new opportunity which is something you are interested in and helps your growth, 
+it's clear you've really valued your time with us and we've definitely valued having you as our manager.
+You've made a big impact, and we'll miss you. I know there is still time so I’ll wish you all the best again in November 
+ 
+```
+
+Melek said good manager compared to his other team. 
+
+<!-- here no impact on changelog -->
