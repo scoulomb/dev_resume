@@ -282,3 +282,11 @@ You've made a big impact, and we'll miss you. I know there is still time so I’
 Melek said good manager compared to his other team. 
 
 <!-- here no impact on changelog -->
+
+
+## Other comments PLN
+
+Je démarre le 1er novembre et 50-50
+Olivia gave the GO
+Olivia râle mais comme dit PL elle était briefe des décembre
+Pas dire GG12 car ne prouve pas dans le role actuel et se plaindre que je pars
