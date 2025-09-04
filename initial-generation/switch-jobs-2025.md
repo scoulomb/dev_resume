@@ -1,8 +1,20 @@
 # Switch Jobs
 
+## Reminder
+
+I did not get GG12 because I was seen as a PO but not as people manager.
+So could get in PM but not as people manager.
+Ask to not be PO but olivia wants team lead to be PO.
+Then could not leave in December as otherwise Luc would not be happy (bad for my career)
+
+Also project and team is gonna be reduced.
+
+And k8s opportunity, it is time to move.
+Saw k8s reposted 3 times.
+
 ## Recommandation de Pierre-Luc NOEL
 
-Apres mon annonce de recherche  
+Apres mon annonce de recherche  (j'avais discute avec Seb T mais je n'avais pas encore postule ni passe entretien)
 Pierre-Luc trouve que d’envisager un départ de LIC pour acquérir de l’expérience dans un domaine que je ne maîtrise pas encore a du sens, afin de démontrer ma capacité à obtenir des résultats par les autres (achieve through other)
 
 ➡️ **My comment:** ceci est partiellement faux car le domaine de la migration est different de l’automation de la configuration SI
@@ -231,7 +243,7 @@ Doit préparer l’évolution vers GG12.
   - « Profil plus senior — moins sous emprise »
 
 
-Je vais rester GG11 un peu de travers mais OK, pas pousser
+
 
 ## Intro email 
 
@@ -290,3 +302,15 @@ Je démarre le 1er novembre et 50-50
 Olivia gave the GO
 Olivia râle mais comme dit PL elle était briefe des décembre
 Pas dire GG12 car ne prouve pas dans le role actuel et se plaindre que je pars
+
+
+## GG
+
+Je vais rester GG11 un peu de travers mais OK, pas pousser
+Car an passe etait proche de l'avoir,
+4 ans en tant que TL sans forcement de reconaissance.
+J'aurai pu prendre une equipe moins challenging.
+J'ai eu la question pendant entretien pourquoi toujours GG11.
+Petite rancoeur sur OLivia
+
+Mais bcp apprecie PLN.
