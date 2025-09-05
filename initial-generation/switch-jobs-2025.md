@@ -275,6 +275,11 @@ And pic
 
 <!— we automate migration and new links creation in Equinix POP, Equinix POP is the cloud edge, cf PrezNewGen   —>
 
+![](com.png)
+
+-> Adjust CIAM
+-> [Start date](#change-of-start-date) -- Optional to put final
+
 ## Team feedback
 
 Mouna said very happy to have me as manager 
@@ -314,3 +319,13 @@ J'ai eu la question pendant entretien pourquoi toujours GG11.
 Petite rancoeur sur OLivia
 
 Mais bcp apprecie PLN.
+
+## Change of start date
+
+ok donc ce sera 01jan, aligned with Seb
+- => misalignement ed gave the go for 1st of November (PLN said him can try) / Seb and Selva aligned.
+- =>But misalignment Olivia/Ranaj where Ranaj also accountable for LIC....
+
+Seb try to delay then departure of Cyril who is moving to PLN (but did not manage to to my knowledge - osef)
+
+Nego GG?
