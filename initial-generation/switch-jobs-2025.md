@@ -329,3 +329,26 @@ ok donc ce sera 01jan, aligned with Seb
 Seb try to delay then departure of Cyril who is moving to PLN (but did not manage to to my knowledge - osef)
 
 Nego GG?
+
+
+## Question I had during itw
+
+Présente parcours Amadeus
+
+Comment tu gères des profils plus sénior
+
+Comment tu vas t y prendre pour la mis year
+
+Quelle différence consultant va staff
+
+T’es manager depuis 4 ans mais encore gg11 pourquoi
+
+
+T as fait la manager induction que cette année pourquoi
+Realign my vison with official one 
+
+Manager not in Erding but to take over Erding part
+
+## Switch 
+
+See [private script gh rep](./../../notes/Links-mig-auto-cloud/2025-consolidation/people/pln-ask-for-gg.md)
